@@ -1,0 +1,8 @@
+name: "01 Understanding CI Contexts"
+on: push
+jobs:
+  event-info-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Trigger event
+        run: echo "My Trigger event is ${{ github.event_name }} event"
