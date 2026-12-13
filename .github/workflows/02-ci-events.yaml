@@ -1,0 +1,13 @@
+name: "02 Understanding CI Contexts"
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+  schedule:
+    - cron: "*/7 * * * *"
+jobs:
+  event-info-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Trigger event
+        run: echo "My Trigger event is ${{ github.event_name }} event"
