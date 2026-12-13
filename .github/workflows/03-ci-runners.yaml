@@ -1,0 +1,11 @@
+name: "03 Understanding CI Runners"
+on: push
+jobs:
+  runner-info-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Runner Details
+        run: |
+          echo "My Runner OS is $RUNNER_OS"
+          echo "My Runner Architecture is $RUNNER_ARCH"
+          echo "My Runner Name is $RUNNER_NAME"
